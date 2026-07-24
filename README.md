@@ -133,13 +133,20 @@ Common strategies it discovers:
 - Adding negative examples (what NOT to extract)
 - Adjusting the complexity distribution of generated examples
 
-## Example Experiment Progression
+## Illustrative output — NOT a real run
 
-Here's a simulated 8-experiment run on the business email extraction task, illustrating the kind of improvements the researcher discovers:
+> [!WARNING]
+> **The numbers below are invented.** They are a mock-up of what the loop
+> prints, written by hand to show the shape of the output. No experiment in
+> this repo has been executed: both notebooks have zero executed cells, and
+> there is no `results/` directory. Do not cite these figures.
+
+This is what an 8-experiment run on the business email extraction task would
+look like, illustrating the kind of improvements the researcher discovers:
 
 ```
 ═══════════════════════════════════════════════════════════════════════
-AUTODATA RESEARCH - Experiment Results
+AUTODATA RESEARCH - Experiment Results     [MOCK-UP — INVENTED NUMBERS]
 ═══════════════════════════════════════════════════════════════════════
 
  #  │ Accuracy │ Status  │ Description
@@ -165,6 +172,7 @@ AUTODATA RESEARCH - Experiment Results
 Best: 67.5% (Experiment 8) — up from 42.0% baseline (+25.5%)
 Kept: 5/9 experiments
 ═══════════════════════════════════════════════════════════════════════
+        ↑ ALL OF THE ABOVE IS FABRICATED FOR ILLUSTRATION
 ```
 
 Notice the pattern: the researcher makes small, testable changes. When something works (explicit schema, CoT, formatting rules), it builds on it. When something fails (all-hard examples, reduced diversity), it learns and pivots.
